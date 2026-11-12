@@ -1,0 +1,57 @@
+{
+  "expo": {
+    "name": "Fair Price",
+    "slug": "fair-price",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "automatic",
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "ph.fairprice.app",
+      "infoPlist": {
+        "NSLocationWhenInUseUsageDescription": "Fair Price uses your location once to pick the nearest area, so prices match where you are."
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#C6F432",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "predictiveBackGestureEnabled": false,
+      "package": "ph.fairprice.app"
+    },
+    "web": {
+      "favicon": "./assets/favicon.png",
+      "bundler": "metro"
+    },
+    "plugins": [
+      "expo-router",
+      "expo-font",
+      [
+        "expo-splash-screen",
+        {
+          "image": "./assets/splash-icon.png",
+          "imageWidth": 96,
+          "backgroundColor": "#F2F3F0",
+          "dark": {
+            "backgroundColor": "#0E100F"
+          }
+        }
+      ],
+      [
+        "expo-location",
+        {
+          "locationWhenInUsePermission": "Fair Price uses your location once to pick the nearest area, so prices match where you are."
+        }
+      ],
+      "expo-localization"
+    ],
+    "scheme": "fairprice",
+    "experiments": {
+      "typedRoutes": true
+    }
+  }
+}

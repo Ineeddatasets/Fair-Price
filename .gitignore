@@ -1,0 +1,12 @@
+node_modules
+.next
+data/*.db*
+next-env.d.ts
+*.tsbuildinfo
+.vercel
+
+# Secrets: every env file except the examples
+.env
+.env.*
+!.env.example
+!.env.turso.example
